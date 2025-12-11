@@ -1,0 +1,20 @@
+# Unity temporary files
+Temp/
+Obj/
+Library/
+Build/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.bak
+*.log
+*.cache
+*.utmp/
